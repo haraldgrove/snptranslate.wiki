@@ -9,10 +9,12 @@ The pedigree file contains from 1 to 6 columns. Columns 2 to 5 are optional, but
 6. Phenotype
 
 ### Marker file
-The marker file contains either 1 or 5 columns.
+The marker file is a Plink map-file, but may contain additional columns (col 5-7).
 
-1. Marker name
-2. Base pair position
-3. Allele1
-4. Allele2
-5. Chromosome
+1. Chromosome
+2. Marker name
+3. Genetic distance
+4. Position
+5. Allele A
+6. Allele B
+7. Alias
