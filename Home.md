@@ -4,8 +4,6 @@ A new program, ioSNP.py, has been added and should be used instead of any previo
 
 Use:
 
-`
-
     usage: ioSNP.py [-h] [-i INPUT] [-n INFORMAT] [-p PEDIGREE] [-m MARKERS]
                 [-c CHROM] [-o OUTPUT] [--output2 OUTPUT2] [-u OUTFORMAT]
                 [-v VERBOSE]
@@ -24,4 +22,3 @@ Use:
       --output2 OUTPUT2     Extra output file
       -u OUTFORMAT, --outformat OUTFORMAT Output file format
       -v VERBOSE, --verbose VERBOSE Prints runtime info
-`
